@@ -202,7 +202,7 @@ importers:
         version: 1.9.0(@types/react@19.3.3)(date-fns@4.4.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@convex-dev/react-query':
         specifier: ^0.1.0
-        version: 0.1.0(@tanstack/react-query@5.108.4(@types/react@19.3.3)(react@19.3.1))(convex@1.51.0(react@19.3.1))
+        version: 0.1.0(@tanstack/react-query@5.108.4(@types/react@19.3.3)(react@19.3.1))(convex@1.51.1(react@19.3.1))
       '@fontsource-variable/public-sans':
         specifier: ^5.2.7
         version: 5.3.0
@@ -243,14 +243,14 @@ importers:
         specifier: ^2.1.1
         version: 2.1.1
       convex:
-        specifier: 1.51.0
-        version: 1.51.0(react@19.3.1)
+        specifier: 1.51.1
+        version: 1.51.1(react@19.3.1)
       convex-ents:
         specifier: 0.20.1
-        version: 0.20.1(convex@1.51.0(react@19.3.1))
+        version: 0.20.1(convex@1.51.1(react@19.3.1))
       convex-helpers:
         specifier: 0.1.137
-        version: 0.1.137(@standard-schema/spec@1.1.0)(convex@1.51.0(react@19.3.1))(prettier@3.9.6)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)
+        version: 0.1.137(@standard-schema/spec@1.1.0)(convex@1.51.1(react@19.3.1))(prettier@3.9.6)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)
       culori:
         specifier: ^4.0.2
         version: 4.0.2
@@ -3000,8 +3000,8 @@ packages:
       zod:
         optional: true
 
-  convex@1.51.0:
-    resolution: {integrity: sha512-Y5gS+JmT2JBq76S3CrQDrdL/Ijs4ZRKsvz3cu5EmHf/QxW18QrHunb5j9WC6lAbWbWc/gvmqpa5lvXzLXFQVJA==}
+  convex@1.51.1:
+    resolution: {integrity: sha512-LAtNLHcSmLJrzIGi+NieEqeDrRv5APTeNFaNsp7PVY98LM4e5VDZer8JRoGe0mXCcg2oAVOUTsP4QjivKkOiow==}
     engines: {node: '>=22.0.0', npm: '>=7.0.0'}
     hasBin: true
     peerDependencies:
@@ -4838,10 +4838,10 @@ snapshots:
     optionalDependencies:
       vitest: 5.1.1(@types/node@26.6.11)(@vitest/browser-preview@5.1.1)(@vitest/ui@5.1.1)(@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.11)(esbuild@0.27.0)(jiti@2.7.0)(typescript@7.0.2)(yaml@2.9.1))
 
-  '@convex-dev/react-query@0.1.0(@tanstack/react-query@5.108.4(@types/react@19.3.3)(react@19.3.1))(convex@1.51.0(react@19.3.1))':
+  '@convex-dev/react-query@0.1.0(@tanstack/react-query@5.108.4(@types/react@19.3.3)(react@19.3.1))(convex@1.51.1(react@19.3.1))':
     dependencies:
       '@tanstack/react-query': 5.108.4(@types/react@19.3.3)(react@19.3.1)
-      convex: 1.51.0(react@19.3.1)
+      convex: 1.51.1(react@19.3.1)
 
   '@cspotcode/source-map-support@0.8.1':
     dependencies:
@@ -6622,13 +6622,13 @@ snapshots:
 
   convert-source-map@2.0.0: {}
 
-  convex-ents@0.20.1(convex@1.51.0(react@19.3.1)):
+  convex-ents@0.20.1(convex@1.51.1(react@19.3.1)):
     dependencies:
-      convex: 1.51.0(react@19.3.1)
+      convex: 1.51.1(react@19.3.1)
 
-  convex-helpers@0.1.137(@standard-schema/spec@1.1.0)(convex@1.51.0(react@19.3.1))(prettier@3.9.6)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7):
+  convex-helpers@0.1.137(@standard-schema/spec@1.1.0)(convex@1.51.1(react@19.3.1))(prettier@3.9.6)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7):
     dependencies:
-      convex: 1.51.0(react@19.3.1)
+      convex: 1.51.1(react@19.3.1)
     optionalDependencies:
       '@standard-schema/spec': 1.1.0
       prettier: 3.9.6
@@ -6636,7 +6636,7 @@ snapshots:
       typescript: 7.0.2
       zod: 4.6.7
 
-  convex@1.51.0(react@19.3.1):
+  convex@1.51.1(react@19.3.1):
     dependencies:
       esbuild: 0.27.0
       prettier: 3.9.6
