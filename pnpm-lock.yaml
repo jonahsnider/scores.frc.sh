@@ -246,8 +246,8 @@ importers:
         specifier: 1.51.1
         version: 1.51.1(react@19.3.1)
       convex-ents:
-        specifier: 0.20.1
-        version: 0.20.1(convex@1.51.1(react@19.3.1))
+        specifier: 0.21.0
+        version: 0.21.0(convex@1.51.1(react@19.3.1))
       convex-helpers:
         specifier: 0.1.138
         version: 0.1.138(@standard-schema/spec@1.1.0)(convex@1.51.1(react@19.3.1))(prettier@3.9.6)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)
@@ -2928,8 +2928,8 @@ packages:
   convert-source-map@2.0.0:
     resolution: {integrity: sha512-Kvp459HrV2FEJ1CAsi1Ku+MY3kasH19TFykTz2xWmMeq6bk2NU3XXvfJ+Q61m0xktWwt+1HSYf3JZsTms3aRJg==}
 
-  convex-ents@0.20.1:
-    resolution: {integrity: sha512-SFNsKKqfW4ZAl2Fs+fR05mE253sqPN0M+ss5qnzH5DjAl+IzGuWPE8X+FRXfxjD4ZLIDYy0rMtWXWI487JQMDg==}
+  convex-ents@0.21.0:
+    resolution: {integrity: sha512-4P0WAxiscTgOrb1/NmD0wJq/vI8mRDzirti6PBEEUSzvOgb/ZYgcn8Td3LDf5nUCnSNghche2S/Vzb3rnGvwQA==}
     peerDependencies:
       convex: ^1.31.3
 
@@ -6583,7 +6583,7 @@ snapshots:
 
   convert-source-map@2.0.0: {}
 
-  convex-ents@0.20.1(convex@1.51.1(react@19.3.1)):
+  convex-ents@0.21.0(convex@1.51.1(react@19.3.1)):
     dependencies:
       convex: 1.51.1(react@19.3.1)
 
