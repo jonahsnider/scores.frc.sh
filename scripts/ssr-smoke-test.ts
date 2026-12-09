@@ -5,7 +5,7 @@ import { setTimeout as delay } from 'node:timers/promises';
 const host = '127.0.0.1';
 const port = 30_000 + (process.pid % 10_000);
 const origin = `http://${host}:${port}`;
-const server = spawn('vp', ['exec', 'wrangler', 'dev', '--local', '--ip', host, '--port', String(port)], {
+const server = spawn('vp', ['preview', '--host', host, '--port', String(port), '--strictPort'], {
 	detached: true,
 	env: {
 		...process.env,

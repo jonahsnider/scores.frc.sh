@@ -23,7 +23,7 @@ jobs:
           - name: Check
             run: vp check
           - name: Build
-            run: vp build
+            run: vp run build
           - name: Run Knip
             run: vp exec knip
       - name: Test production SSR
