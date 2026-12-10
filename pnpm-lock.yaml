@@ -202,7 +202,7 @@ importers:
         version: 1.9.0(@types/react@19.3.3)(date-fns@4.4.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@convex-dev/react-query':
         specifier: ^0.1.0
-        version: 0.1.0(@tanstack/react-query@5.108.7(@types/react@19.3.3)(react@19.3.1))(convex@1.51.1(react@19.3.1))
+        version: 0.1.0(@tanstack/react-query@5.108.7(@types/react@19.3.3)(react@19.3.1))(convex@1.51.2(react@19.3.1))
       '@fontsource-variable/public-sans':
         specifier: ^5.2.7
         version: 5.3.1
@@ -243,14 +243,14 @@ importers:
         specifier: ^2.1.1
         version: 2.1.1
       convex:
-        specifier: 1.51.1
-        version: 1.51.1(react@19.3.1)
+        specifier: 1.51.2
+        version: 1.51.2(react@19.3.1)
       convex-ents:
         specifier: 0.21.0
-        version: 0.21.0(convex@1.51.1(react@19.3.1))
+        version: 0.21.0(convex@1.51.2(react@19.3.1))
       convex-helpers:
         specifier: 0.1.139
-        version: 0.1.139(@standard-schema/spec@1.1.0)(convex@1.51.1(react@19.3.1))(prettier@3.9.6)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)
+        version: 0.1.139(@standard-schema/spec@1.1.0)(convex@1.51.2(react@19.3.1))(prettier@3.9.6)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)
       culori:
         specifier: ^4.0.2
         version: 4.0.2
@@ -2781,8 +2781,8 @@ packages:
       zod:
         optional: true
 
-  convex@1.51.1:
-    resolution: {integrity: sha512-LAtNLHcSmLJrzIGi+NieEqeDrRv5APTeNFaNsp7PVY98LM4e5VDZer8JRoGe0mXCcg2oAVOUTsP4QjivKkOiow==}
+  convex@1.51.2:
+    resolution: {integrity: sha512-FHTW+yxQ8NLTMmEup04gx1tQ+RXizHGmXETTT4w5zSAbrYixBIb3mw7rEFokTQSE/xp9JJbzNjJaAisGC9oxNw==}
     engines: {node: '>=22.0.0', npm: '>=7.0.0'}
     hasBin: true
     peerDependencies:
@@ -4127,18 +4127,6 @@ packages:
     engines: {node: '>=16'}
     hasBin: true
 
-  ws@8.21.0:
-    resolution: {integrity: sha512-Vsp28b7DRcimFQvrqu2Wek3z1iYxDCWqHYB8Qsnk/S4RfaCQzPGPyBNuVjJV3cd6UiKtUtp6sNM77gWvzcCH+g==}
-    engines: {node: '>=10.0.0'}
-    peerDependencies:
-      bufferutil: ^4.0.1
-      utf-8-validate: '>=5.0.2'
-    peerDependenciesMeta:
-      bufferutil:
-        optional: true
-      utf-8-validate:
-        optional: true
-
   ws@8.22.0:
     resolution: {integrity: sha512-Ydggc987+RO0AnWtZ/7Wq9FtNvcrL1b/RO0ud9mWjUPgDrsAAwQSF51sm2hm1XofbU/4jkpGEsLFsZZxU+1DOg==}
     engines: {node: '>=10.0.0'}
@@ -4484,10 +4472,10 @@ snapshots:
 
   '@cloudflare/workers-types@5.20261207.1': {}
 
-  '@convex-dev/react-query@0.1.0(@tanstack/react-query@5.108.7(@types/react@19.3.3)(react@19.3.1))(convex@1.51.1(react@19.3.1))':
+  '@convex-dev/react-query@0.1.0(@tanstack/react-query@5.108.7(@types/react@19.3.3)(react@19.3.1))(convex@1.51.2(react@19.3.1))':
     dependencies:
       '@tanstack/react-query': 5.108.7(@types/react@19.3.3)(react@19.3.1)
-      convex: 1.51.1(react@19.3.1)
+      convex: 1.51.2(react@19.3.1)
 
   '@cspotcode/source-map-support@0.8.1':
     dependencies:
@@ -6140,13 +6128,13 @@ snapshots:
 
   convert-source-map@2.0.0: {}
 
-  convex-ents@0.21.0(convex@1.51.1(react@19.3.1)):
+  convex-ents@0.21.0(convex@1.51.2(react@19.3.1)):
     dependencies:
-      convex: 1.51.1(react@19.3.1)
+      convex: 1.51.2(react@19.3.1)
 
-  convex-helpers@0.1.139(@standard-schema/spec@1.1.0)(convex@1.51.1(react@19.3.1))(prettier@3.9.6)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7):
+  convex-helpers@0.1.139(@standard-schema/spec@1.1.0)(convex@1.51.2(react@19.3.1))(prettier@3.9.6)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7):
     dependencies:
-      convex: 1.51.1(react@19.3.1)
+      convex: 1.51.2(react@19.3.1)
     optionalDependencies:
       '@standard-schema/spec': 1.1.0
       prettier: 3.9.6
@@ -6154,11 +6142,11 @@ snapshots:
       typescript: 7.0.2
       zod: 4.6.7
 
-  convex@1.51.1(react@19.3.1):
+  convex@1.51.2(react@19.3.1):
     dependencies:
       esbuild: 0.27.0
       prettier: 3.9.6
-      ws: 8.21.0
+      ws: 8.23.1
     optionalDependencies:
       react: 19.3.1
     transitivePeerDependencies:
@@ -7494,8 +7482,6 @@ snapshots:
       '@cloudflare/workerd-linux-64': 1.20261207.1
       '@cloudflare/workerd-linux-arm64': 1.20261207.1
       '@cloudflare/workerd-windows-64': 1.20261207.1
-
-  ws@8.21.0: {}
 
   ws@8.22.0: {}
 

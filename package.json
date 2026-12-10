@@ -32,7 +32,7 @@
 		"@tanstack/router-plugin": "1.170.1",
 		"class-variance-authority": "^0.7.1",
 		"clsx": "^2.1.1",
-		"convex": "1.51.1",
+		"convex": "1.51.2",
 		"convex-ents": "0.21.0",
 		"convex-helpers": "0.1.139",
 		"culori": "^4.0.2",
