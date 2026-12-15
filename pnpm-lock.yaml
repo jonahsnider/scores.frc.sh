@@ -249,8 +249,8 @@ importers:
         specifier: 0.21.0
         version: 0.21.0(convex@1.51.2(react@19.3.1))
       convex-helpers:
-        specifier: 0.1.139
-        version: 0.1.139(@standard-schema/spec@1.1.0)(convex@1.51.2(react@19.3.1))(prettier@3.9.6)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)
+        specifier: 0.1.140
+        version: 0.1.140(@standard-schema/spec@1.1.0)(convex@1.51.2(react@19.3.1))(prettier@3.9.6)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)
       culori:
         specifier: ^4.0.2
         version: 4.0.2
@@ -2762,8 +2762,8 @@ packages:
     peerDependencies:
       convex: ^1.31.3
 
-  convex-helpers@0.1.139:
-    resolution: {integrity: sha512-z+5nwqR5l8n8siCTFVC+Wii9RkPRHZJhePu+I0EsKrFeyqjgIr7yT+S/q9df5Bcyg6W1avEjfqtuR3Q+ygg2Jg==}
+  convex-helpers@0.1.140:
+    resolution: {integrity: sha512-EUFf8lQGig2OrmA+wSmJpSSj97Z4lyA1EdsqAWpotZMUSSPmeqORaf/rrRkDnajGAVH7rZGxP7eQqU7e3WO2RA==}
     hasBin: true
     peerDependencies:
       '@standard-schema/spec': ^1.0.0
@@ -6167,7 +6167,7 @@ snapshots:
     dependencies:
       convex: 1.51.2(react@19.3.1)
 
-  convex-helpers@0.1.139(@standard-schema/spec@1.1.0)(convex@1.51.2(react@19.3.1))(prettier@3.9.6)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7):
+  convex-helpers@0.1.140(@standard-schema/spec@1.1.0)(convex@1.51.2(react@19.3.1))(prettier@3.9.6)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7):
     dependencies:
       convex: 1.51.2(react@19.3.1)
     optionalDependencies:
