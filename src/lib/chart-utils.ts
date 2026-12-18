@@ -19,7 +19,7 @@ export function weekKey(weekNumber: number) {
 	return `week-${weekNumber}`;
 }
 
-export function tbaUrl(year: number, eventCode: string, matchNumber: number, matchLevel: MatchLevel) {
+export function match13Url(year: number, eventCode: string, matchNumber: number, matchLevel: MatchLevel) {
 	let urlMatchNumber: string;
 
 	if (matchLevel === 'quals') {
@@ -39,9 +39,7 @@ export function tbaUrl(year: number, eventCode: string, matchNumber: number, mat
 		}
 	}
 
-	return `https://www.thebluealliance.com/match/${year}${encodeURIComponent(
-		eventCode.toLowerCase(),
-	)}_${urlMatchNumber}`;
+	return `https://www.match13.com/match/${year}${encodeURIComponent(eventCode.toLowerCase())}_${urlMatchNumber}`;
 }
 
 // Note: this assume 2023 double elims bracket

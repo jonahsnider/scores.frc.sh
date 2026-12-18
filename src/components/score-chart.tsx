@@ -23,7 +23,7 @@ import {
 	ChartTooltip,
 	ChartTooltipContent,
 } from '@/components/ui/chart';
-import { formatMatch, formatRecordHeldFor, tbaUrl, weekKey, weekName } from '@/lib/chart-utils';
+import { formatMatch, formatRecordHeldFor, match13Url, weekKey, weekName } from '@/lib/chart-utils';
 import { api } from '../../convex/_generated/api';
 
 type Props = {
@@ -116,7 +116,7 @@ export function ScoreChart({ year, eventCode }: Props) {
 
 		const record = chartData[index];
 		if (record) {
-			window.open(tbaUrl(year, record.eventCode, record.matchNumber, record.matchLevel), '_blank');
+			window.open(match13Url(year, record.eventCode, record.matchNumber, record.matchLevel), '_blank');
 		}
 	};
 
