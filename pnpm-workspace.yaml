@@ -3,8 +3,8 @@ allowBuilds:
   sharp: true
   workerd: true
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@8.4.4001
-  vite-plus: 1.11.1
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.5000
+  vite-plus: 1.12.0
 minimumReleaseAgeExclude:
   - '@cloudflare/build-output-utils@1.0.0'
   - '@cloudflare/config@1.0.0'
