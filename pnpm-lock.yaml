@@ -204,11 +204,11 @@ importers:
         specifier: ^0.1.0
         version: 0.1.0(@tanstack/react-query@5.108.9(@types/react@19.3.4)(react@19.3.1))(convex@1.52.0(react@19.3.1))
       '@fontsource-variable/public-sans':
-        specifier: ^5.2.7
-        version: 5.3.1
+        specifier: ^6.0.0
+        version: 6.0.0
       '@fontsource-variable/source-sans-3':
-        specifier: ^5.2.9
-        version: 5.3.2
+        specifier: ^6.0.0
+        version: 6.0.0
       '@plausible-analytics/tracker':
         specifier: ^0.4.4
         version: 0.4.7
@@ -763,11 +763,11 @@ packages:
   '@floating-ui/utils@0.2.12':
     resolution: {integrity: sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==}
 
-  '@fontsource-variable/public-sans@5.3.1':
-    resolution: {integrity: sha512-CqFfKAccDwwTjSB+8xcAyiCbOcd9V35/Jm/X01OjmAkzTX5+MO78vw09oNfX9qxYcdEf+/wTc0X0SjcEIkMXEQ==}
+  '@fontsource-variable/public-sans@6.0.0':
+    resolution: {integrity: sha512-5G+7BS+mDoOMOZycpelFS2Q9K0sSOyS67Gurt6yg8aZi94zMfwxhoh1VPQCoEdRjrGpVzWBZhefovgE5bViOLA==}
 
-  '@fontsource-variable/source-sans-3@5.3.2':
-    resolution: {integrity: sha512-G1t3yt64PlbNXspYNxXe3chh/cv6K1gTOmV36MCaDkmfTyNOaUB7Aqhs/ceUlOxIDvn1rOpwV2eViE/ke+F+Gw==}
+  '@fontsource-variable/source-sans-3@6.0.0':
+    resolution: {integrity: sha512-yosOYKXRU1O37PiODtJIF1hOcuLR5xPsU9V8ZUhxTWM34D99Z2FT9jI9ntpnJGiJtCOCIsnsJxOu3+n8e/OOrg==}
 
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
@@ -4607,9 +4607,9 @@ snapshots:
 
   '@floating-ui/utils@0.2.12': {}
 
-  '@fontsource-variable/public-sans@5.3.1': {}
+  '@fontsource-variable/public-sans@6.0.0': {}
 
-  '@fontsource-variable/source-sans-3@5.3.2': {}
+  '@fontsource-variable/source-sans-3@6.0.0': {}
 
   '@img/colour@1.1.0': {}
 
